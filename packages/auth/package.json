@@ -1,0 +1,9 @@
+{
+	"type": "module",
+	"dependencies": {
+		"@aws-sdk/client-sesv2": "^3.844.0",
+		"@openauthjs/openauth": "^0.4.3",
+		"hono": "^4.8.4",
+		"valibot": "^1.1.0"
+	}
+}

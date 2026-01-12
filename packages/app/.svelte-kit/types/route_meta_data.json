@@ -1,0 +1,19 @@
+{
+	"/": [
+		"src/routes/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/api/callback": [
+		"src/routes/api/callback/+server.ts"
+	],
+	"/archive": [
+		"src/routes/+layout.server.ts"
+	],
+	"/new": [
+		"src/routes/+layout.server.ts"
+	],
+	"/signin": [
+		"src/routes/signin/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	]
+}
